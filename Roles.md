@@ -2,6 +2,7 @@ Three roles are defined: Scrum master, Architect and UX designer. Each role will
 
 ## Scrum master
 **In charge of:** ensuring the processes are respected.
+
 **Tasks:**
 * Meetings scheduling and animating
 * Ensure a prototype is ready for demo (coordinate with UX designer)
@@ -11,6 +12,7 @@ Three roles are defined: Scrum master, Architect and UX designer. Each role will
 
 ## Architect
 **In chage of:** ensuring a coherence in the code structure and conventions.
+
 **Tasks:**
 * Providing guidelines
 * Document guidelines to ensure coherence with previous and future architects
@@ -19,7 +21,8 @@ Three roles are defined: Scrum master, Architect and UX designer. Each role will
 
 ## UX designer
 **In charge of:** defining and verifying the user's journey
-**Tasks**
+
+**Tasks:**
 * UX definition
 * High level test reviewing and completion (to ensure the UX is tested, instead of "only" features)
 * Demo during presentation
