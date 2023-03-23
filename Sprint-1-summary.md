@@ -12,3 +12,6 @@ During this sprint, I created the firebase database to represent a user's card c
 During this first sprint, I was able to implement an interface using a webapi for MagicTheGathering to retrieve information about the cards and the sets of cards of MagicTheGathering. However, I spent most of my allocated time to help my teammates debugging and understanding how Android works so that we all started on a good basis.
 
 As a scrum master, I also took the time to check wether my teammates could share their work and issues with each other, so everyone was aware of the work done and in progress. However, I think we didn't spend enough time to figure out the way the app was supposed to work, and each of us was doing a separate task with a clear idea about the app in general.
+
+## Bastien
+During this sprint, I spent most of the time trying to implement the Google authentication feature and adding it to the Firebase project. This took me more time than expected due to the difficulties in managing the different dependencies and manipulating Firebase-related objects. I finally have been able to complete the task but it may be helpful to allocate more time in the future for tasks that involve integrating complex third-party services.
