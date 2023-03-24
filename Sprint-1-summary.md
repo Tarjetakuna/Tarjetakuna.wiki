@@ -18,3 +18,10 @@ During this sprint, I spent most of the time trying to implement the Google auth
 
 ## William
 During this sprint, I implemented the filter activity and the display collection of cards. The first task took me a lot longer than expected, because I had to familiarise myself with android studio and Kotlin, furthermore I started implementing it with the wrong UI, so I had to restart almost all of it which took me a long time as well.
+
+## Team summary:
+Overall, the team made progress during the sprint, but there were some areas for improvement. Communication could have been better to ensure everyone had a clear understanding of the app's functionality and goals. Some team members struggled with time management and prioritization, leading to delays and a lack of comprehensive testing. Code reviews could also be improved to promote knowledge sharing and catch errors earlier in the development process.
+
+On the positive side, the team members showed resilience and dedication, taking on new challenges and persevering through difficulties. They also demonstrated a willingness to learn and improve, seeking out documentation and assistance when needed.
+
+To improve in future sprints, the team should focus on better communication and collaboration, setting clear goals and expectations and regularly checking in with each other. Time management and prioritization should also be addressed, with a focus on completing critical tasks and ensuring comprehensive testing. Finally, the team should continue to seek out opportunities for learning and growth, including code reviews and seeking out external resources when needed.
