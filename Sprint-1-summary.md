@@ -15,3 +15,6 @@ As a scrum master, I also took the time to check wether my teammates could share
 
 ## Bastien
 During this sprint, I spent most of the time trying to implement the Google authentication feature and adding it to the Firebase project. This took me more time than expected due to the difficulties in managing the different dependencies and manipulating Firebase-related objects. I finally have been able to complete the task but it may be helpful to allocate more time in the future for tasks that involve integrating complex third-party services.
+
+## William
+During this sprint, I implemented the filter activity and the display collection of cards. The first task took me a lot longer than expected, because I had to familiarise myself with android studio and Kotlin, furthermore I started implementing it with the wrong UI, so I had to restart almost all of it which took me a long time as well.
