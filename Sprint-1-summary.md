@@ -19,6 +19,11 @@ During this sprint, I spent most of the time trying to implement the Google auth
 ## William
 During this sprint, I implemented the filter activity and the display collection of cards. The first task took me a lot longer than expected, because I had to familiarise myself with android studio and Kotlin, furthermore I started implementing it with the wrong UI, so I had to restart almost all of it which took me a long time as well.
 
+## Kelvin
+During this sprint, I started by implementing the base of the model. That is, the definition of a card, a set, a deck and its enums (for example for the rarity of a card). Then I got down to my first task: creating a fragment to scan a card. After many hours, mainly used to adapt to this ecosystem that is Android Studio, my task is finished: it allows taking a picture of a card, and to display a text and the picture taken according to the success or no. The tests were implemented with a coverage of 100%.
+The main concern I had was at the level of compatibility, so I created a class allowing to choose the right function according to the SDK of the phone.
+Then my second task was to build a fragment to create a deck. However, after consultation with the team, I decided along the way to abandon this project in order to focus on the collector and non-player part of the application.
+
 ## Team summary:
 Overall, the team made progress during the sprint, but there were some areas for improvement. Communication could have been better to ensure everyone had a clear understanding of the app's functionality and goals. Some team members struggled with time management and prioritization, leading to delays and a lack of comprehensive testing. Code reviews could also be improved to promote knowledge sharing and catch errors earlier in the development process.
 
