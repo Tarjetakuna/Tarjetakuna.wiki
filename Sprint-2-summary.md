@@ -8,6 +8,10 @@ I am however aware that having been bed sick for a week at the start of the seme
 ## Annie
 ## Julien
 ## Bastien
+During this sprint, I fixed the Google authentication bug, which didn't take me too long to solve, and implemented the feature that allows to export the user's collection into an excel file. It took me quite a while to figure out how the Android's file system works but I finally found a way to achieve what I wanted.
+
+Next time, I may want to consider how to integrate the feature into the application before starting working on it. I initially created it as an activity, then had to redo it as a fragment, and finally settled on using a simple object callable from the action bar. This made me waste some time that I could have used to improve other aspects of the application.
+
 ## William
 ## Kelvin
 ## Team summary
