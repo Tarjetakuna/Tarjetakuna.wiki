@@ -15,7 +15,7 @@ During this sprint, I migrated the activities into fragments and Annie and I did
 Furthermore, I noticed that the time management is still too poor as I spend a lot more time on the tasks as I indicated for the expected time
 
 ## Kelvin
-I started my sprint by implementing my first task. It consisted of creating a fragment (_singleCard_) to display a Magic the Gathering card in more detail. One of the problems I had was to correctly implement the fragment change (from _Browser_ to _SingleCard_). In addition, the tests to test the download of card images took me a long time.
+I started my sprint by implementing my first task. It consisted of creating a fragment (_singleCard_) to display a Magic the Gathering card in more detail. One of the problems I had was to correctly implement the fragment change (from _Browser_ to _SingleCard_). In addition, the tests to test the download of card images took me a long time. However, I spent many hours trying to fix issues related to tests with connectedCheck (I even sent you an email). Unfortunately I could not correct, I did not find a solution.
 
 My second task was to create a search function at _BrowseFragment_. After some research on the internet, I was able to complete my task with a majority of written tests.
 
