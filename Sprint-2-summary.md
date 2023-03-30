@@ -14,6 +14,7 @@ Next time, I may want to consider how to integrate the feature into the applicat
 
 ## William
 During this sprint, I migrated the activities into fragments and Annie and I did the add cards as wanted or owned together, because our tasks were extremely similar, we lost a lot of time determining what we had to do and how to separate it, but in the end, we decided to do it together as we were not sure about the differences between them.
+Furthermore, I noticed that the time management is still too poor as I spend a lot more time on the tasks as I indicated for the expected time
 
 ## Kelvin
 ## Team summary
