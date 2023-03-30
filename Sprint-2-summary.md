@@ -16,3 +16,4 @@ Furthermore, I noticed that the time management is still too poor as I spend a l
 
 ## Kelvin
 ## Team summary
+Overall, the team still tends to underestimate its tasks. It has also been noted that the tasks should be more clearly defined and separated to simplify the repartition of the tasks between team members.
