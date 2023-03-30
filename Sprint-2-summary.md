@@ -4,6 +4,8 @@ During this sprint, I tried to define clear time slots when I could work on this
 I am however aware that having been bed sick for a week at the start of the semester has delayed my onboarding process and caused me to performed badly those two first sprints, so I try to keep a bright spirit and overcome those challenges.
 
 ## Annie
+During this sprint, I helped with the conversion of the project to fragments regarding firebase, and linking the browse feature with the database and the new owned/wanted feature in collaboration with William. The main challenges of this sprint were time management and clarity of our goals. From the last sprint it felt like the tasks were a bit vague so it was easy to overstep. In the end, since William and I had overlapping tasks, we worked together and that worked well. Hopefully next sprint we will set clearer goals and I will start working earlier in the week as well. Since I've been working mainly with Firebase so far, it would be nice to work on something in a different area for the next sprint.  
+
 ## Julien
 ## Bastien
 During this sprint, I fixed the Google authentication bug, which didn't take me too long to solve, and implemented the feature that allows to export the user's collection into an excel file. It took me quite a while to figure out how the Android's file system works but I finally found a way to achieve what I wanted.
