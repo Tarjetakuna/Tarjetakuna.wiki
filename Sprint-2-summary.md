@@ -13,5 +13,7 @@ During this sprint, I fixed the Google authentication bug, which didn't take me 
 Next time, I may want to consider how to integrate the feature into the application before starting working on it. I initially created it as an activity, then had to redo it as a fragment, and finally settled on using a simple object callable from the action bar. This made me waste some time that I could have used to improve other aspects of the application.
 
 ## William
+During this sprint, I migrated the activities into fragments and Annie and I did the add cards as wanted or owned together, because our tasks were extremely similar, we lost a lot of time determining what we had to do and how to separate it, but in the end, we decided to do it together as we were not sure about the differences between them.
+
 ## Kelvin
 ## Team summary
