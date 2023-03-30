@@ -1,4 +1,4 @@
-# Sprint 1 summary
+# Sprint 2 summary
 
 ## Jérôme
 During this sprint, I developped processes to increase the productivity both within the team and at personnal level. At team level, the development of roles aims at encouraging some kind of leadership in defining directions for the user experience and code structure.
