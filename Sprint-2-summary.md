@@ -15,5 +15,12 @@ During this sprint, I migrated the activities into fragments and Annie and I did
 Furthermore, I noticed that the time management is still too poor as I spend a lot more time on the tasks as I indicated for the expected time
 
 ## Kelvin
+I started my sprint by implementing my first task. It consisted of creating a fragment (_singleCard_) to display a Magic the Gathering card in more detail. One of the problems I had was to correctly implement the fragment change (from _Browser_ to _SingleCard_). In addition, the tests to test the download of card images took me a long time.
+
+My second task was to create a search function at _BrowseFragment_. After some research on the internet, I was able to complete my task with a majority of written tests.
+
+After these two tasks, I embarked on a cleaning of all the cirrus warnings. After a few hours, I completed this task.
+
+Finally, I ended up preparing the demo and cleaning up the issues and the Scrum board.
 ## Team summary
 Overall, the team still tends to underestimate its tasks. It has also been noted that the tasks should be more clearly defined and separated to simplify the repartition of the tasks between team members.
