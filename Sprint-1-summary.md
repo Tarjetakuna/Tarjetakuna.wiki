@@ -22,7 +22,7 @@ During this sprint, I started by implementing the base of the model. That is, th
 The main concern I had was at the level of compatibility, so I created a class allowing to choose the right function according to the SDK of the phone.
 Then my second task was to build a fragment to create a deck. However, after consultation with the team, I decided along the way to abandon this project in order to focus on the collector and non-player part of the application.
 
-## Team summary:
+## Team summary
 Overall, the team made progress during the sprint, but there were some areas for improvement. Communication could have been better to ensure everyone had a clear understanding of the app's functionality and goals. Some team members struggled with time management and prioritization, leading to delays and a lack of comprehensive testing. Code reviews could also be improved to promote knowledge sharing and catch errors earlier in the development process.
 
 On the positive side, the team members showed resilience and dedication, taking on new challenges and persevering through difficulties. They also demonstrated a willingness to learn and improve, seeking out documentation and assistance when needed.
