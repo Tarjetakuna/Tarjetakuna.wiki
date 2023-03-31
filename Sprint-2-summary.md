@@ -7,6 +7,12 @@ I am however aware that having been bed sick for a week at the start of the seme
 During this sprint, I helped with the conversion of the project to fragments regarding firebase, and linking the browse feature with the database and the new owned/wanted feature in collaboration with William. The main challenges of this sprint were time management and clarity of our goals. From the last sprint it felt like the tasks were a bit vague so it was easy to overstep. In the end, since William and I had overlapping tasks, we worked together and that worked well. Hopefully next sprint we will set clearer goals and I will start working earlier in the week as well. Since I've been working mainly with Firebase so far, it would be nice to work on something in a different area for the next sprint.  
 
 ## Julien
+During this sprint, I worked on the web api to gather information on Magic The Gathering cards and sets. While this was already started last sprint, it was not tested,  which was done this week including some refactoring, and it was lacking some basic search on the api. I implemented the search for a card by its name, id or set code, and the search for a set by its code. However, while implementing this, I noticed that the api was very slow for searching, which necessarly means a new task on the webapi integration for next sprint.
+
+I was not able to start my second task because the tasks on the webapi took longer than expected.
+
+Goals were clear for me, but not so much for other developper, and this made me take quite some time to talk with them about the structure of the app. Maybe we can use some time at the begining of the  next sprint to clarify the work to be done by each.
+
 ## Bastien
 During this sprint, I fixed the Google authentication bug, which didn't take me too long to solve, and implemented the feature that allows to export the user's collection into an excel file. It took me quite a while to figure out how the Android's file system works but I finally found a way to achieve what I wanted.
 
