@@ -1,5 +1,6 @@
 ## Jérôme
 ## Annie
+This sprint I was responsible for changing the UI to make it more coherent across the app. During the research phase I came across Jetpack Compose and Material 3, which seemed pretty interesting. However, although they would’ve made designing the UI much more efficient, after almost 8h of trying to follow tutorials on not only how to use compose, but how to migrate our project to it, I realized it would’ve required to rewrite all the fragments, viewmodels, and tests which is a whole task on its own and probably not feasible for a single person at this stage in the project. So, to be able to complete my task I had to abandon that idea (although I did learn a lot) and decided to redesign the UI using xml. There was a bit of a learning curve there too, but the main difficulty was the volume of files I had to change, especially as PRs were merging. This took about another 8h, which is what I predicted for this sprint task, although I ended up spending double that time in total.
 ## Julien
 ## Bastien
 ## William
