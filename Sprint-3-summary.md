@@ -5,6 +5,7 @@ This sprint I started a big task, detecting text on cards. I spent quite some ti
 I had to do a lot of refactoring on the original Scanner fragment which was requesting a picture to the default android camera app, because this was not very efficient. The main work is now a live-feed of the camera video in the app, on which we can apply different features called "use case". It is used in prevision of the live-analysis to run OCR on the live feed and showing directly to the user the detect text.
 It was a long task and was not finished entirely this sprint, but mostly implemented.
 ## Bastien
+This sprint, I implemented a filter and a sorter to display the cards in the browser fragment. The filter part isn't fully complete as dealing with the layout part took me some time and the midterms period did not help. Anyway I am satisfied with the feature I added to the project and I estimated the time correctly this time.
 ## William
 This sprint I tried to implement the local database, but due to a lot of confusion on how to implement it, I wasted a lot of time and did not manage to finish it. Furthermore I was overwhelmed by midterms that happened at the same time as the sprint, so I did not have time to continue working on the project. I did not want to put too much pressure on myself and risk to do a bad code so I decided not to focus too much on this sprint, but I will work on it after the midterm is over so that I will be clear minded and will be able to make a better code.
 ## Kelvin
