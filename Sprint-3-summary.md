@@ -9,4 +9,7 @@ This sprint, I implemented a filter and a sorter to display the cards in the bro
 ## William
 This sprint I tried to implement the local database, but due to a lot of confusion on how to implement it, I wasted a lot of time and did not manage to finish it. Furthermore I was overwhelmed by midterms that happened at the same time as the sprint, so I did not have time to continue working on the project. I did not want to put too much pressure on myself and risk to do a bad code so I decided not to focus too much on this sprint, but I will work on it after the midterm is over so that I will be clear minded and will be able to make a better code.
 ## Kelvin
+During this sprint, I noticed that Julien had fixed the search for the api, which makes me skip my first task. I took this opportunity to notice that he did not use the api made available at all, to make a big refactor in order to use it. after a few hours, I realized that, even if the API is very simple, the timeout set is much too low and it is impossible to make requests. especially since it's been 3 years since there has been a single update on it.
+
+I took advantage that Jerôme left to advance in one of these tasks, that is to say, the creation of a fragment to display the information of a set. Moreover, I was able to progress in my second task by adding tests that seemed to me to be missing in order to mount our coverage.
 ## Team summary
