@@ -13,3 +13,4 @@ During this sprint, I noticed that Julien had fixed the search for the api, whic
 
 I took advantage that Jerôme left to advance in one of these tasks, that is to say, the creation of a fragment to display the information of a set. Moreover, I was able to progress in my second task by adding tests that seemed to me to be missing in order to mount our coverage.
 ## Team summary
+In general, this sprint was not our greatest advance: with the loss of one of our members, the midterms and the "holidays" serving much more to revise the midterms than to rest, the project remained in the background . we will take advantage of the next sprint to get back on track to move forward optimally.
