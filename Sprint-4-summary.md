@@ -15,3 +15,4 @@ Then I turned to my second task, which was to solve the problem of certificates 
 
 For my last task, it is not finished yet, so I have the branch which is still in progress. It is a question of improving the SingleSet and eventually the SingleCard as well. I took quite an inordinate amount of time to display an SVG file, but now it's done!
 ## Team summary
+In general, this sprint was a lot of work for all of us and the tests have caused us a lot of problems on how to implement them and how to make it pass Cirrus CI. Especially the Cirrus CI tests were hard to resolve since all of our tests worked locally.
