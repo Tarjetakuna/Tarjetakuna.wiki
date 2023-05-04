@@ -1,5 +1,9 @@
 ## Annie
 ## Julien
+
+During this sprint, my first task was to finish the scanner fragment to get the live video feed of the camera on the application. It works locally, but all tests on cirrus CI always fail, so that we didnt merge it into the main branch until now.
+My second task was to do the text detection in the image. This was delayed a lot as it depends on the first task. However the implementation works as well locally, and text can be detected in images.
+
 ## Bastien
 ## William
 ## Kelvin
