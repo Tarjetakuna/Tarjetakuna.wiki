@@ -5,7 +5,7 @@ During this sprint, my first task was to finish the scanner fragment to get the 
 My second task was to do the text detection in the image. This was delayed a lot as it depends on the first task. However the implementation works as well locally, and text can be detected in images.
 
 ## Bastien
-During this sprint, I implemented a view to display the maps returned by the API. The task was not very complicated but the fact that the API used was changed during the sprint slowed down my work a bit. However, I had a lot of other things to do during this sprint, so I had to do it at the last moment. I didn't have time to finish my task in time to merge it. 
+During this sprint, I implemented a view to display the cards returned by the API. The task was not very complicated but the fact that the API used was changed during the sprint slowed down my work a bit. However, I had a lot of other things to do during this sprint, so I started to do it at the last moment. I didn't have time to finish my task in time to merge it. 
 I realize that I did not plan my work very well these last two weeks. I will try to do better for the next sprint.
 
 ## William
