@@ -6,6 +6,8 @@ My second task was to do the text detection in the image. This was delayed a lot
 
 ## Bastien
 ## William
+During this sprint, I finished implementing the cache (local database) and I synced it with firebase when possible. I encounted a lot difficulties during the tests which has extended the hours I spent on this issue. Because of it, I did not manage to finish my second task which was to implement another cache for the web API cards. Furthermore, since Bastien was migrating the web API into the browser, it made my work "useless" and I probably have to redo it later on. I also encountered a problem with the version of the database and I had to add a "migrating function" which I am currently working on.
+Overall, the first task was done smoothly (except for the tests) and the second one was a bit harder to implement.
 ## Kelvin
 During this sprint, I started my first task which was to make some tests more consistent by adding a mockData so that we don't have to constantly create new MagicCards/sets.
 
