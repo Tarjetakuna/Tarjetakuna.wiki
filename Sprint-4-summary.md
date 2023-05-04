@@ -5,6 +5,9 @@ During this sprint, my first task was to finish the scanner fragment to get the 
 My second task was to do the text detection in the image. This was delayed a lot as it depends on the first task. However the implementation works as well locally, and text can be detected in images.
 
 ## Bastien
+During this sprint, I implemented a view to display the maps returned by the API. The task was not very complicated but the fact that the API used was changed during the sprint slowed down my work a bit. However, I had a lot of other things to do during this sprint, so I had to do it at the last moment. I didn't have time to finish my task in time to merge it. 
+I realize that I did not plan my work very well these last two weeks. I will try to do better for the next sprint.
+
 ## William
 During this sprint, I finished implementing the cache (local database) and I synced it with firebase when possible. I encounted a lot difficulties during the tests which has extended the hours I spent on this issue. Because of it, I did not manage to finish my second task which was to implement another cache for the web API cards. Furthermore, since Bastien was migrating the web API into the browser, it made my work "useless" and I probably have to redo it later on. I also encountered a problem with the version of the database and I had to add a "migrating function" which I am currently working on.
 Overall, the first task was done smoothly (except for the tests) and the second one was a bit harder to implement.
