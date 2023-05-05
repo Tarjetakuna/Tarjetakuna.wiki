@@ -1,4 +1,5 @@
 ## Annie
+During this sprint I worked on finshing the ui and refactors to make the code more maintainable. In general it took a lot longer than I thought mainly due to random things not working and having to rewrite a lot of the layouts, as some pr's coming through and having to constantly fix merge conflicts. Then, I started working on the user home page where once the user is logged in, they have a personalized home screen with their name and statistics and planning to have a "card of the day" displayed. I didn't get too far with that as I had a lot of my days in the second week blocked out due to my bachelor project experiments, and I had quite a few problems with the tests, so I will need to finish that next sprint. 
 ## Julien
 
 During this sprint, my first task was to finish the scanner fragment to get the live video feed of the camera on the application. It works locally, but all tests on cirrus CI always fail, so that we didnt merge it into the main branch until now.
@@ -20,4 +21,4 @@ For my last task, it is not finished yet, so I have the branch which is still in
 ## Team summary
 In general, this sprint was a lot of work for all of us and the tests have caused us a lot of problems on how to implement them and how to make it pass Cirrus CI. Especially the Cirrus CI tests were hard to resolve since all of our tests worked locally.
 
-To sump up, we still have made major improvement on the application with the new design, database, scanner and card display errors
+To sum up, we still have made major improvement on the application with the new design, database, scanner and card display errors
