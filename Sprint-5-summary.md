@@ -6,3 +6,4 @@ During this sprint I implemented the possibility for the user to put more than o
 During this sprint, I implemented the request location from the user, get its current location and link it to the firebase each 5 mins. The tasks were not too hard, but, as usual, the tests took me most of the time to implement.
 ## Kelvin
 ## Team summary
+Overall, this sprint involved a lot of hard work and collaboration, especially during the database refactor process. The addition of the Firebase emulator has been beneficial by improving our testing capabilities and strengthening the reliability of our database. With a solid foundation in place, we are now well positioned to deliver a consistent version of the application in the next sprint.
