@@ -1,4 +1,3 @@
-## Jérôme
 ## Annie
 ## Julien
 ## Bastien
