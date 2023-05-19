@@ -1,6 +1,8 @@
 ## Annie
 This sprint I reorganzied database and the way we use it, to allow users interacting with each other and re-implemented some of the foundational card and user functions. At the beginning it was a bit difficult to see what to do, especially since this task was so huge and I wanted to make sure that what I was doing was actually useful for the others and would be easy to extend from for their tasks. Luckily, I could rely on some of my teammates for help to make sure I achieved this. Nevertheless, it still took far more time than expected. 
 ## Julien
+Along this sprint I implemented the messaging system between users. I made the UI for the list of chats as well as for the single chat (with many messages) and the back end with the firebase to store the chats and messages in a efficient way. As the tasks were quite separated, it was easy to implement tests for both tasks and allowed to have a good coverage.
+However, a messaging system is quite complex, and with the firebase refactoring, I didn't have the time to implement the last piece, i.e. linking the chats to the user, in the fireabase and in the UI. However, as both the chats and messages are implemented already, it's a matter of hours until linking with the user.
 ## Bastien
 During this sprint I implemented the possibility for the user to put more than one copy of a card in his collection and I helped my colleagues to refactor the database because almost all our tasks of the week required changes in the database. Making good tests that pass was the hardest part of this sprint on my side but it helped me understand better how the database works.
 ## William
