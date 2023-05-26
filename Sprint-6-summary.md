@@ -1,6 +1,6 @@
 ## Jérôme
 ## Annie
-During this sprint, I focused on improvng the google sign in process. 
+During this sprint, I focused on improvng the google sign in process and fixing bug #43. Initially, it was using several fragments, and so I integrated all into the Home fragment, keeping the Authentication fragment as the holder of the actual google sign in process.
 ## Julien
 ## Bastien
 ## William
