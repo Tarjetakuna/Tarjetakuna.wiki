@@ -2,6 +2,9 @@
 ## Annie
 During this sprint, I focused on improvng the google sign in process and fixing issue #43. Initially, it was using several fragments, and so I integrated all into the Home fragment, keeping the Authentication fragment as the holder of the actual google sign in process.
 ## Julien
+This sprint I was able to finalize the messaging system between users, by being able to send messages from a user to another one, creating a new chat if needed, and having the messages up-to-date on the app by using listeners on Firebase. 
+The UI link for sending the first message is still missing (as the way to start talking is to find someone that has or want the same card as you, which is not finished), but when having a chat, you can send new messages and receive them.
+
 ## Bastien
 ## William
 ## Kelvin
