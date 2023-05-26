@@ -8,6 +8,7 @@ The UI link for sending the first message is still missing (as the way to start 
 During this sprint, I had time to adapt the old task that I had not finished to the new structure of the project. It was pretty straightforward to know what I had to do but writing clean and solid tests was the most complicated part for me this week.
 
 ## William
+During this sprint, I implemented the database sync. I had troubles combining the different data from firebase to create the card with the right lastUpdated field and quantity, but in the end I managed to do it.
 ## Kelvin
 During this short week, I was able to concentrate my time on my task of the past week: as the database was changed, everything had to be modified to adapt the code and make it more flexible.
 ## Team summary
