@@ -1,6 +1,6 @@
 ## Jérôme
 ## Annie
-During this sprint, I focused on improvng the google sign in process. There's still some issues with the tests and I think it comes from an issue with mocking the signed in user, but that will be finished before the deadline. 
+During this sprint, I focused on improvng the google sign in process. 
 ## Julien
 ## Bastien
 ## William
